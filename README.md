@@ -113,7 +113,7 @@ This project was developed as a React practice project to improve my understandi
 
 ## 👨‍💻 Developer
 
-**Hemanth Reddy**
+**Hemanth A**
 
 GitHub: [Hemanthreddy0321](https://github.com/Hemanthreddy0321)
 
