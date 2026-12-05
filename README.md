@@ -111,6 +111,26 @@ This project was developed as a React practice project to improve my understandi
 - Reusable components
 - CSS styling and responsive design
 
+
+
+## 📸 Project Screenshots
+
+### Home Page
+![Home Page](public/screenshots/homepage.png)
+
+### Products Page
+![Products Page](public/screenshots/Productspage.png)
+
+### Product Details
+![Product Details](public/screenshots/productdetailpage.png)
+
+### Cart 
+![Cart](public/screenshots/cart-orders.png)
+
+## Orders
+![Orders](public/screenshots/orderspage.png)
+
+
 ## 👨‍💻 Developer
 
 **Hemanth A**
