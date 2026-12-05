@@ -125,7 +125,7 @@ This project was developed as a React practice project to improve my understandi
 ![Product Details](public/screenshots/productdetailpage.png)
 
 ### Cart 
-![Cart](public/screenshots/cart-orders.png)
+![Cart](public/screenshots/cartpage.png)
 
 ## Orders
 ![Orders](public/screenshots/orderspage.png)
